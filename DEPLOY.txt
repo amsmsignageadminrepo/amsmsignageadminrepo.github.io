@@ -1,0 +1,39 @@
+Saints of the Day — static site package
+========================================
+
+What this is
+------------
+The AbleSign "Saints of the Day" player (one page that works out today's
+Coptic date itself and shows only today's saints and events, with the
+Passion Week / Holy Fifty season rule) packaged for a static web host.
+AbleSign references it by URL instead of an uploaded file, so the 20 MB
+website-file upload limit does not apply.
+
+Contents
+--------
+index.html      the player (calendar + season logic, all 366 days' titles,
+                and a per-day picture list). It loads ONLY the current
+                day's picture files.
+img/            725 picture files (JPEG, max width 1600) — every picture
+                the player can request, including the season pictures
+                (Crucifixion, Resurrection, Thomas, Ascension, Pentecost).
+                A few files with a "--<month>-<day>" suffix are older
+                versions of a picture that certain days' slides still
+                carry; each day references the version its slide shows.
+
+Deploy
+------
+Any static host works: GitHub Pages, Netlify, Cloudflare Pages, or any
+ordinary web space. Upload the CONTENTS of this folder so that index.html
+sits at the site root with the img/ folder beside it, e.g.:
+
+    https://<your-host>/index.html
+    https://<your-host>/img/kiahk-02-hor-labeled.jpg
+
+Then in AbleSign: Websites -> Add Website -> enter the index.html URL.
+
+Size
+----
+Total package: 148.4 MB (index.html 159 KB,
+img/ 148.3 MB across 725 files).
+Only the current day's few pictures are downloaded by the display.
