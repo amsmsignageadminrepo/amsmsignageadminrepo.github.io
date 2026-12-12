@@ -14,7 +14,7 @@ Contents
 index.html      the player (calendar + season logic, all 366 days' titles,
                 and a per-day picture list). It loads ONLY the current
                 day's picture files.
-img/            725 picture files (JPEG, max width 1600) — every picture
+img/            726 picture files (JPEG, max width 1600) — every picture
                 the player can request, including the season pictures
                 (Crucifixion, Resurrection, Thomas, Ascension, Pentecost).
                 A few files with a "--<month>-<day>" suffix are older
@@ -34,6 +34,6 @@ Then in AbleSign: Websites -> Add Website -> enter the index.html URL.
 
 Size
 ----
-Total package: 148.4 MB (index.html 159 KB,
-img/ 148.3 MB across 725 files).
+Total package: 296.4 MB (index.html 159 KB,
+img/ 148.5 MB across 726 files).
 Only the current day's few pictures are downloaded by the display.
